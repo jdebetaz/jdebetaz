@@ -126,13 +126,13 @@
       ]
     },
     {
-      "name": ".dotfiles",
-      "url": "https://github.com/jdebetaz/.dotfiles",
-      "description": "My dotfiles and shell setup.",
-      "language": "Shell",
+      "name": "adventofcode",
+      "url": "https://github.com/jdebetaz/adventofcode",
+      "description": "My Advent of Code solutions.",
+      "language": "TypeScript",
       "tags": [
-        "shell",
-        "dotfiles"
+        "typescript",
+        "puzzles"
       ]
     }
   ],
