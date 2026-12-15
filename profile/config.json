@@ -12,16 +12,12 @@
   "photoBackgroundTolerance": 0,
   "about": [
     {
-      "message": "[what I'm building now]",
+      "message": "Contributing to the Odoo Community Association (OCA)",
       "when": "today"
     },
     {
-      "message": "[what I'm learning]",
+      "message": "Building trading tools: risk manager and trading journal",
       "when": "this week"
-    },
-    {
-      "message": "[something I shipped]",
-      "when": "last month"
     },
     {
       "message": "Started coding",
