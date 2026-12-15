@@ -1,0 +1,199 @@
+{
+  "username": "jdebetaz",
+  "name": "JONATHAN",
+  "role": "Full stack developer",
+  "location": "",
+  "photo": "profile/photo.png",
+  "photoFocus": {
+    "x": 0.5,
+    "y": 0.5,
+    "zoom": 1.3
+  },
+  "photoBackgroundTolerance": 0,
+  "about": [
+    {
+      "message": "[what I'm building now]",
+      "when": "today"
+    },
+    {
+      "message": "[what I'm learning]",
+      "when": "this week"
+    },
+    {
+      "message": "[something I shipped]",
+      "when": "last month"
+    },
+    {
+      "message": "Started coding",
+      "when": "2010"
+    }
+  ],
+  "stack": [
+    {
+      "name": "PHP",
+      "icon": "siPhp"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "siJavascript"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "siTypescript"
+    },
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "Go",
+      "icon": "siGo"
+    },
+    {
+      "name": "Node.js",
+      "icon": "siNodedotjs"
+    },
+    {
+      "name": "Express",
+      "icon": "siExpress"
+    },
+    {
+      "name": "Symfony",
+      "icon": "siSymfony"
+    },
+    {
+      "name": "Laravel",
+      "icon": "siLaravel"
+    },
+    {
+      "name": "AdonisJS",
+      "icon": "siAdonisjs"
+    },
+    {
+      "name": "React",
+      "icon": "siReact"
+    },
+    {
+      "name": "Vue.js",
+      "icon": "siVuedotjs"
+    },
+    {
+      "name": "Docker",
+      "icon": "siDocker"
+    },
+    {
+      "name": "Ansible",
+      "icon": "siAnsible"
+    },
+    {
+      "name": "Terraform",
+      "icon": "siTerraform"
+    },
+    {
+      "name": "Odoo",
+      "icon": "siOdoo"
+    }
+  ],
+  "projects": [
+    {
+      "name": "OCA",
+      "url": "https://github.com/OCA",
+      "description": "Odoo Community Association: open source Odoo modules I contribute to.",
+      "language": "Python",
+      "tags": [
+        "odoo",
+        "python"
+      ]
+    },
+    {
+      "name": "mission-dahu",
+      "url": "https://github.com/Summit-Foundation-NGO/mission-dahu",
+      "description": "Project for the Summit Foundation NGO.",
+      "language": "JavaScript",
+      "tags": [
+        "javascript",
+        "ngo"
+      ]
+    },
+    {
+      "name": "jonathan-d.ch",
+      "url": "https://jonathan-d.ch",
+      "description": "My personal website.",
+      "language": "HTML",
+      "tags": [
+        "website",
+        "portfolio"
+      ]
+    },
+    {
+      "name": ".dotfiles",
+      "url": "https://github.com/jdebetaz/.dotfiles",
+      "description": "My dotfiles and shell setup.",
+      "language": "Shell",
+      "tags": [
+        "shell",
+        "dotfiles"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@jdebetaz",
+      "url": "https://www.instagram.com/jdebetaz/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@jdebetaz",
+      "url": "https://github.com/jdebetaz",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/jdebetaz",
+      "url": "https://www.linkedin.com/in/jdebetaz",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Website",
+      "handle": "jonathan-d.ch",
+      "url": "https://jonathan-d.ch",
+      "icon": "globe"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "sub": "#7A5E5A",
+      "scale": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "sub": "#A98F8B",
+      "scale": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  },
+  "photoMask": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "rx": 0.46,
+    "ry": 0.5
+  }
+}

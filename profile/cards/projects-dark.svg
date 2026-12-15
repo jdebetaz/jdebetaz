@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1304" height="134" viewBox="-12 -12 1304 134" role="img" aria-label="Projects">
+<title>Projects</title>
+<style>@font-face{font-family:JB;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAUMABAAAAAACdAAAASwAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AXBEICoc8hisLIAABNgIkAzwEIAWEPgcgDAcbBwgjEZaTE2R/cWAbkxp7pToVska0h0tzuNbxYlToIOQJXRvx2fTx56d739Uxgmqt77N65u0RoyJQwGwZhDl3GuVxeGD4hPOTXf4LtHNiYA32NsLkuBFQXrp8o4UrF53Qgp26/wNA5xaZUrqtWqux4kBDchQ4lpTq8PczXaRNoBJ4TTod/f9WjUWb7dOigoYTjALJorg7wAIc2BEdgd5hu4EBvq387QcKVAYkuRBCJhdKygsVVRYCFTXWWAwbMW6i8nIoChCoqLch0sr+5it7N65WFTFx/NjmFX+YQovdsXLNgpXKIxDy0lz+UnQC4+15mhpHlZH2JzfGkvkxW88gJCqIFMPSMUNwWXMbs3//f8H786Jzc3HieZHapnc0VyaE8hJqy9Ba2rJk6cbAso3zVkY1oa26SjIhRXUQyJAij6Ok80j9rJhNXDVjzQ42R3l/bhSqKi8paW6RZVZaa2NRoLkFlLLG+qDia3G2OBUrP1EcF6ACBiPVIPfStD4Q7YndqI/aQFeSpClS0LqF+MOJpvWqhlYUqtWsaqlq6lKrcu9+IGLb/SoZ7adDuAjBG2An0X7FoRexAhhgS6AjO32Qv+AjpO28cBJ4SgcrMve/BApTskfZ2jc4lChA+QWUvgiUQND25b9jiMGw207sHOEIQICSzwcrswUvfFIEB7iwCQHwdqsw50i9MOFnkejEQ2jfA6fQ+erVS2B+WYxwcgvdq7AjBY6XL2FrCErvnQwoRkGi4LvDDOPeB6HhsqUGO5oVwvpyCrroUVbQWX1m1j0/6OuS40lxcZnEKo9VSmJZMSmJk31d84OAQvjAZNeF7v7JNltrbaXB4LNxXn4nj+oMuLUmobEYS5VHK7FUXEJFcpRQEdIa7cnL78JHSX4nMtHOp+kkvc4CSm0V+b8G5GDbQksSS6BEqqygEo0IAAd/upf7vxCwnF2dkCRl/RR6HOuMvsYhjVh3Tn4XPWD5ndjEMFMnPUTzuxJocxml5IBk7rJSRiDshfZbz9rJa2xtfRPdF3B6e0tOsdj2aN/K3xLyRIi6S4oogfC/EKYT3aPGcOJpkBtcQxOdMbKVVtpKS4hEuiCUinmsul7uoOmpBaXxcV9Qi1qUTTVVdZ0tXYnN3bVnZc+/lMS8jyN2+2otcitb6msaepx9MFLdVC+Jp/ipU/KpD/yDiMuPckhbMa0RkTwmhkdGtAIgtVWGkqrV2oUVYRKpUxZS3hNIfXO8+8/uaoN/K59lH/D41smT5fWPbvz8V0mRltzZK0oSCP4PR5q6Qvq/WQ8hMlQbO01PJZlkbYrRM61rYOh+vwneClRzrLxzpWNvyyRUsj8TeQWc/7Olhcae0JKqrtEygx2n5TpbTCvT0DhqSUcteYLK6jbkRzij2hy+4k+uriKW+PRk71TtQu/EaL9rcHR4ZKFucIHN9Y5OzTdOT01n8MHhxYneOefg3Pzo2quiczNzc3Ls7dFSRHShxXiV1bGyy4t7lV+YL07PrM59ETzVnJ26ou0j9GAVT3a1zJXI2GC/rYsuYmRkeg5kSj5y48LMfGlW1vDo6usW+zL7pyezLug067v+FL9Itf+DuQA+ofej2HUqPwQAAAA=) format('woff2')}@font-face{font-family:JB;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAARgABAAAAAACHgAAAQFAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoVohGwLGAABNgIkAywEIAWEJgcgDAcb0AbILgZj90KJSUREK5PNDmf1jeqD+nh42O/duffJRKWtLg9Rixat/l/BQ4LQxVPC4xKNuvc/duWf2fAErDFZ8zwrztllAPVX5aVKbZZwJQi30anREouTjy78E6P9DxALu/+ZCsvO/+X0xhRrTfGMo99cthbd+3YgbQsosECjMSYeNjA8ynphoAmmILsHY5FPItALSCmUQq1LCHSbVQHZi6nNsE8JjSDQbV0TtOHVvHuDRBSyAFlc5kX0FhX52F4EcCQYHdeBHEKApItpGiYe3g3gDScRxf+dx6gijI5FQF7/ZyDX8yUs2i2ETolRKFahj3x+AgFu3x8MI9nCqF0KIWMQIJAQdX5DXgTIf0CiwCiSoBc8CPSP/37tpGG4oBiikSyS/IQ764wTjjpcMGMh4MMHQA8YB3qxDWI9Kb0HaciGVbVZF/R1zU+nZQ33F23kZ6RXPU/uE2jp47TuLJjsQdqbltzaevoUibxnNZ0saWd62uMJWktoGdXpj5UtPAG9lWwr97p6WrH4hXPIOG0U3dFXtjQNts7ksTZYdcegvKpHz9ZiXQp0V3mzh6Qq/bikuysTLXRr2oM029ajcSKmdT8OCaFZlh5O61OsU7l7LMT1urPle9x9fBtp1/QnGVpJ8/K3IszgjEglXDzEUIyVbI5Rv1Con6lj0NWF+amsAfGWhNUfAkmA6SDqmm2L9pCPULYpR8k90bZZ1DUdhI4uzEdjDoi2RC6g45jMmxJ+2NTMnmK0cUPTmdiUOV9axXLT6bOswo+IU2+Jg2RL7/YbwomOjKe80N6Jeal4VLwhZgATww7gDCvaRPBwmFzYYIOGk3tHaRvUMehbHwtU6xyWaLQOPDLYslxNC/T0Kmh2KOoUXGumYtWzpd+bOroeVVcuXJLs92TYFEqNz4w3uSMGknS28WZ9U3u0qqLMgu0fzHSrVfqwPQj+E3abJudw4vDJuZOPEo9yqJQjCWhvN+3U1u40eY+BXLcbte4rsA9ON8ULNwxBbpbDd+c1/dnc/52kYhv8eHjlhHD4y/u//nCb6nSRPhFqCYLfFs6LDczOUBNAmFxPXgSnhGpIjDRaE7QPlXxTO/AdAj1e0ekd9TiJQjYMf0whyi584y+tDLPuKFOnb8rCpjVlad2AsjINU9RW1RkFvcaVtU7flAN6df9Hg9JwWkzEoCgFwqCwgGE2uAAfP4ISjiCWNCggKkUjJiqmk1hM2AgrXFJKQExUDbIuZL16e4ZqBKqmFPVwBI/Yq3dGp1b7+MUSMXGTknuxrgzt4XrUMBcQvJ4VxvSSAgzCDfeNiYwG0C8mCXlbxvxBCHEpbN26+QQQ/EYN6TIsJqJ7hka791hoRWKa1wwZCPxPpvl2PQMAAA==) format('woff2')}
+text{font-family:JB,'JetBrains Mono',ui-monospace,Menlo,monospace}
+.p,.dr,.fl,.fa,.sl,.lit{animation-duration:12s;animation-iteration-count:infinite;animation-fill-mode:backwards;animation-timing-function:ease-out;transform-box:fill-box;transform-origin:center}
+.p{animation-name:pop}.dr{animation-name:drop}.fl{animation-name:flip}.fa{animation-name:fade}.sl{animation-name:slide}.lit{animation-name:lit}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}2.5%{opacity:1;transform:scale(1.18)}4%{transform:scale(1)}88%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-40px)}2.5%{opacity:1;transform:translateY(2px)}4%{transform:translateY(0)}88%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(-40px)}}
+@keyframes flip{0%{opacity:0;transform:scale(1,0)}2.5%{opacity:1;transform:scale(1,1.07)}4%{transform:scale(1,1)}88%{opacity:1;transform:scale(1,1)}94%,100%{opacity:0;transform:scale(1,0)}}
+@keyframes fade{0%{opacity:0;}2.5%{opacity:1;}4%{}88%{opacity:1;}94%,100%{opacity:0;}}
+@keyframes slide{0%{opacity:0;transform:translateX(-14px)}2.5%{opacity:1;transform:translateX(0)}4%{transform:translateX(0)}88%{opacity:1;transform:translateX(0)}94%,100%{opacity:0;transform:translateX(-14px)}}
+@keyframes lit{0%{opacity:0;fill:#FF5A5E;transform:scale(.3)}2.5%{opacity:1;fill:#FF5A5E;transform:scale(1.2)}6%{fill:#E1141A;transform:scale(1)}88%{opacity:1;fill:#E1141A}94%,100%{opacity:0}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.blink{animation:blink 1s steps(1) infinite}
+
+.d5{animation-delay:0.20s}.d7{animation-delay:0.28s}.d9{animation-delay:0.36s}.d10{animation-delay:0.40s}.d12{animation-delay:0.48s}.d14{animation-delay:0.56s}.d16{animation-delay:0.64s}.d17{animation-delay:0.68s}.d19{animation-delay:0.76s}.d21{animation-delay:0.84s}.d23{animation-delay:0.92s}.d24{animation-delay:0.96s}.d26{animation-delay:1.04s}.d28{animation-delay:1.12s}.d30{animation-delay:1.20s}.d31{animation-delay:1.24s}.d33{animation-delay:1.32s}.d35{animation-delay:1.40s}.d37{animation-delay:1.48s}.d38{animation-delay:1.52s}.d40{animation-delay:1.60s}.d42{animation-delay:1.68s}.d44{animation-delay:1.76s}.d45{animation-delay:1.80s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<rect x="1" y="1" width="1278" height="108" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+<text x="40" y="68" font-size="38" font-weight="700" fill="#FBF3EC">Projects</text>
+<text x="40" y="94" font-size="16" fill="#A98F8B">selected repositories</text>
+<rect class="p d5" x="760" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d7" x="780" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d9" x="800" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d10" x="820" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d12" x="840" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d14" x="860" y="46" width="14" height="14" rx="3" fill="#5A0D12"/>
+<rect class="p d16" x="880" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d17" x="900" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d19" x="920" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d21" x="940" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d23" x="960" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d24" x="980" y="46" width="14" height="14" rx="3" fill="#9A1218"/>
+<rect class="p d26" x="1000" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d28" x="1020" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d30" x="1040" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d31" x="1060" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d33" x="1080" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d35" x="1100" y="46" width="14" height="14" rx="3" fill="#E1141A"/>
+<rect class="p d37" x="1120" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<rect class="p d38" x="1140" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<rect class="p d40" x="1160" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<rect class="p d42" x="1180" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<rect class="p d44" x="1200" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+<rect class="p d45" x="1220" y="46" width="14" height="14" rx="3" fill="#FF5A5E"/>
+</svg>
