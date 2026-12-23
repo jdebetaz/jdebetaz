@@ -398,6 +398,7 @@ text{font-family:JB,'JetBrains Mono',ui-monospace,Menlo,monospace}
 <rect class="p d39" x="820" y="96" width="12" height="12" rx="2.5" fill="#9A1218"/>
 <rect x="820" y="111" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect x="820" y="126" width="12" height="12" rx="2.5" fill="#24100F"/>
+<rect x="820" y="141" width="12" height="12" rx="2.5" fill="#24100F"/>
 <rect class="lit d55" x="775" y="111" width="12" height="12" rx="2.5" fill="#E1141A" stroke="#FBF3EC" stroke-width="1.2"/>
 <rect class="lit d57" x="775" y="126" width="12" height="12" rx="2.5" fill="#E1141A" stroke="#FBF3EC" stroke-width="1.2"/>
 <rect class="lit d58" x="775" y="141" width="12" height="12" rx="2.5" fill="#E1141A" stroke="#FBF3EC" stroke-width="1.2"/>
@@ -429,7 +430,7 @@ text{font-family:JB,'JetBrains Mono',ui-monospace,Menlo,monospace}
 <text x="40" y="280" font-size="14" fill="#A98F8B">lit up: longest streak, Nov 30, 2026 to Dec 20, 2026</text>
 <text class="fa d10" x="930" y="108" font-size="40" font-weight="700" fill="#E1141A">3200</text>
 <text class="fa d10" x="1040" y="106" font-size="17" font-weight="700" fill="#FBF3EC">contributions</text>
-<text class="fa d13" x="930" y="132" font-size="14" fill="#A98F8B">Dec 21, 2025 - Dec 22, 2026</text>
+<text class="fa d13" x="930" y="132" font-size="14" fill="#A98F8B">Dec 21, 2025 - Dec 23, 2026</text>
 <text class="fa d18" x="930" y="186" font-size="40" font-weight="700" fill="#E1141A">0</text>
 <text class="fa d18" x="968" y="184" font-size="17" font-weight="700" fill="#FBF3EC">current streak (days)</text>
 <text class="fa d20" x="930" y="210" font-size="14" fill="#A98F8B">no active streak</text>
